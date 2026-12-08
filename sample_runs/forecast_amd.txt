@@ -1,0 +1,29 @@
+================================================================================================
+ signal-forecaster | AMD | horizon +5d | as of 2026-11-13 | close 277.62
+================================================================================================
+ Universe   AAPL AMD MSFT NVDA SPY  (500 bars for AMD, 2024-11-18 .. 2026-11-13)
+ Regime     realized vol 36.1% (10th pct) | volume 0.93x avg (63rd pct)
+ Levels     support 216.50 | resistance 278.47 (20-bar window) | 2-bar low
+ Baseline   475 setups | win 56.0% | avg +1.36% per 5d
+ Similar vol (28.9% .. 43.3%): 164 setups | win 60.4% | avg +1.66%
+
+ Top-5 signals active on 2026-11-13 (ranked by conviction)
+-------------------------------------------------------------------------------------------
+   #  Signal                    k  Matches   Win %  ExpRet %   Peer %   Fcst %   Conv  Call
+-------------------------------------------------------------------------------------------
+   1  UP                        1      194    60.3     +2.08    +0.43    +2.49   4.21  LONG
+   2  UP>UP                     2      102    65.7     +3.02    +0.43    +3.33   4.11  LONG
+   3  UP_VOL_NORM               1      127    55.1     +1.73    +0.43    +2.14   2.88  LONG
+   4  UP>UP_VOL_NORM            2       65    58.5     +2.01    +0.43    +2.37   2.36  LONG
+   5  DN>UP>UP                  3       36    66.7     +2.85    +0.43    +3.01   2.20  LONG
+-------------------------------------------------------------------------------------------
+   9 active signatures, 0 skipped with fewer than 8 matches
+
+ Peer-graph boost for AMD: +0.43% over +5d
+   AAPL -> AMD              lag 1d | strength +0.15 | leader move  +3.06% | boost  +0.21%
+   NVDA -> AMD              lag 1d | strength +0.32 | leader move  +0.90% | boost  +0.17%
+   SPY -> AMD               lag 1d | strength +0.15 | leader move  +0.55% | boost  +0.06%
+
+ Tickers AMD leads (BFS tiers over the lead-lag graph):
+   nobody
+================================================================================================

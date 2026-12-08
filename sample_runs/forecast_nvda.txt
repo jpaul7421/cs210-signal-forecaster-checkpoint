@@ -1,0 +1,27 @@
+================================================================================================
+ signal-forecaster | NVDA | horizon +5d | as of 2026-11-13 | close 180.51
+================================================================================================
+ Universe   AAPL AMD MSFT NVDA SPY  (500 bars for NVDA, 2024-11-18 .. 2026-11-13)
+ Regime     realized vol 31.9% (15th pct) | volume 0.82x avg (47th pct)
+ Levels     support 172.89 | resistance 206.18 (20-bar window) | 5-bar high
+ Baseline   475 setups | win 46.3% | avg +0.32% per 5d
+ Similar vol (25.5% .. 38.3%): 114 setups | win 42.1% | avg -0.87%
+
+ Top-5 signals active on 2026-11-13 (ranked by conviction)
+-------------------------------------------------------------------------------------------
+   #  Signal                    k  Matches   Win %  ExpRet %   Peer %   Fcst %   Conv  Call
+-------------------------------------------------------------------------------------------
+   1  UP>DOJI                   2       16    50.0     +0.81    +0.92    +1.57   0.63  LONG
+   2  UP>UP>DOJI                3        9    55.6     +1.28    +0.92    +1.75   0.57  LONG
+   3  DOJI_VOL_NORM             1       23    34.8     -2.36    +0.92    -0.75   0.54  SHORT
+   4  DOJI                      1       38    44.7     -0.56    +0.92    +0.51   0.41  LONG
+   5  UP>DOJI_VOL_NORM          2        9    33.3     -2.67    +0.92    -0.34   0.11  SHORT
+-------------------------------------------------------------------------------------------
+   6 active signatures, 1 skipped with fewer than 8 matches
+
+ Peer-graph boost for NVDA: +0.92% over +5d
+   SPY -> NVDA              lag 2d | strength +0.18 | leader move  +1.99% | boost  +0.92%
+
+ Tickers NVDA leads (BFS tiers over the lead-lag graph):
+   hop 1: AMD
+================================================================================================
